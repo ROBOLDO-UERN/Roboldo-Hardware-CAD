@@ -1,0 +1,11 @@
+name: Mecânica CAD & Elétrica CI/CD
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  cad-ci:
+    uses: ROBOLDO-UERN/.github/.github/workflows/reusable-assets-cad-ci.yml@main
