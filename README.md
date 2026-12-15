@@ -7,7 +7,7 @@ Repositório oficial de engenharia mecânica e elétrica do **Roboldo** (**LAR /
 ## 🎯 Escopo do Repositório
 
 - **Modelagem Mecânica CAD 3D (`cad_3d/`)**: Estrutura física do Roboldo (cabeça, tronco, braços, chassi, suportes de sensores LiDAR/câmera e encaixe da tela Nextion).
-- **Projeto Elétrico (`eletrica/`)**: Diagramas de ligação, distribuição de tensão (bateria, BMS, reguladores step-down), barramentos de motores e sensores.
+- **Projeto Elétrico (`eletrica/` e [`docs/hardware/`](docs/hardware/electrical-modeling.md))**: Diagramas de ligação, distribuição de tensão (bateria, monitor de bateria, reguladores step-down), barramento dos servos e periféricos.
 - **BOM (`docs/BOM.md`)**: Lista completa de componentes mecânicos e eletrônicos utilizados na montagem.
 
 ---
@@ -28,6 +28,7 @@ Roboldo-Hardware-CAD/
 │   ├── cabeca/        # Peças 3D da cabeça e suporte da tela Nextion
 │   ├── bracos/        # Articulações, engrenagens e suportes de servos/motores
 │   └── chassi_base/   # Base móvel, suporte de bateria e sensores (LiDAR)
-├── eletrica/          # Esquemas elétricos (KiCad / PDF) e diagrama de blocos
+├── eletrica/          # Scripts do esquemático e da placa (Fusion), biblioteca de peças
 └── docs/              # BOM (Lista de Materiais) e manual de montagem física
+    └── hardware/      # Modelagem elétrica: diagrama de blocos, pinagem, balanço energético, E-Stop
 ```
